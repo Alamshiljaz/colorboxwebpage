@@ -1,0 +1,10 @@
+1) git init 
+2) git config --global user.name "username"
+3) git config --global user.email "emailid"
+4) git config --list        (q)
+5) git status
+6) git add -A   /   git add ney1.jpg index.html 
+
+  git commit-m "message"
+  git remote add "name" "path"
+  git push "name" master
